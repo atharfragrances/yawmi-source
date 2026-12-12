@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="log_prayer"
+        android:enabled="true"
+        android:icon="@drawable/ic_prayer"
+        android:shortcutShortLabel="@string/sc_log_short"
+        android:shortcutLongLabel="@string/sc_log_long">
+        <intent
+            android:action="com.atharfragrances.yawmi.OPEN"
+            android:targetPackage="com.atharfragrances.yawmi"
+            android:targetClass="com.atharfragrances.yawmi.MainActivity">
+            <extra android:name="open" android:value="prayer" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="wird"
+        android:enabled="true"
+        android:icon="@drawable/ic_quran"
+        android:shortcutShortLabel="@string/sc_wird_short"
+        android:shortcutLongLabel="@string/sc_wird_long">
+        <intent
+            android:action="com.atharfragrances.yawmi.OPEN"
+            android:targetPackage="com.atharfragrances.yawmi"
+            android:targetClass="com.atharfragrances.yawmi.MainActivity">
+            <extra android:name="open" android:value="wird" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="adhkar"
+        android:enabled="true"
+        android:icon="@drawable/ic_today"
+        android:shortcutShortLabel="@string/sc_adhkar_short"
+        android:shortcutLongLabel="@string/sc_adhkar_long">
+        <intent
+            android:action="com.atharfragrances.yawmi.OPEN"
+            android:targetPackage="com.atharfragrances.yawmi"
+            android:targetClass="com.atharfragrances.yawmi.MainActivity">
+            <extra android:name="open" android:value="adhkar" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+</shortcuts>

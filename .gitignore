@@ -1,0 +1,13 @@
+# مفيش توقيع ولا أصول كبيرة في الريبو
+keystore/
+*.jks
+*.keystore
+*.apk
+*.idsig
+build/
+qdata/
+assets/mushaf/
+assets/quran/words.db
+*.pyc
+__pycache__/
+.DS_Store

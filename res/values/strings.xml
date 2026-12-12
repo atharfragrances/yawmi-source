@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">يومي</string>
+    <string name="widget_desc">الصلاة الجاية والعدّاد</string>
+    <string name="sc_log_short">سجّل صلاة</string>
+    <string name="sc_log_long">سجّل صلاة</string>
+    <string name="sc_wird_short">وردي</string>
+    <string name="sc_wird_long">ورد القرآن</string>
+    <string name="sc_adhkar_short">الأذكار</string>
+    <string name="sc_adhkar_long">أذكار حصن المسلم</string>
+</resources>

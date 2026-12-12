@@ -1,0 +1,5 @@
+CREATE TABLE word (sura INTEGER, aya INTEGER, n INTEGER, form TEXT, root TEXT, pos TEXT, descr TEXT, tr TEXT, lemma TEXT, infl TEXT, st INTEGER, en INTEGER)
+CREATE TABLE ayah (sura INTEGER, aya INTEGER, e3rab TEXT)
+CREATE TABLE mean (sura INTEGER, aya INTEGER, txt TEXT, mean TEXT)
+CREATE TABLE tafsir (sura INTEGER, aya INTEGER, txt TEXT)
+CREATE TABLE irab (sura INTEGER, aya INTEGER, n INTEGER, txt TEXT)

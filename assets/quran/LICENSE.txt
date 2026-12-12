@@ -1,0 +1,18 @@
+Quran text
+==========
+The Quran text in this application (file quran/uthmani.txt) is the Uthmani text
+distributed by the Tanzil Project (https://tanzil.net).
+
+License (Tanzil Project):
+Permission is granted to copy and distribute verbatim copies of the Quran text
+provided here, but changing the text is not allowed. The text can be used in any
+website or application, provided that its source (Tanzil Project) is clearly
+indicated, and a link is made to tanzil.net.
+
+The text is used verbatim, without any change.
+
+Quran metadata (sura names, page, juz and sajda positions)
+==========================================================
+Taken from https://tanzil.net/res/text/metadata/quran-data.js
+Copyright (C) 2008-2009 Tanzil.info
+License: Creative Commons Attribution 3.0

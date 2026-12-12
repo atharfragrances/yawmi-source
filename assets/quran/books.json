@@ -1,0 +1,52 @@
+[
+  {
+    "id": "muyassar",
+    "name": "التفسير الميسر",
+    "author": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "kind": "tafsir",
+    "source": "alquran.cloud — نسخة ar.muyassar",
+    "license": "نص متاح للتوزيع المجاني مع نسبة العمل للمجمع",
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "gharib",
+    "name": "السراج في بيان غريب القرآن",
+    "author": "محمد بن عبد العزيز الخضيري",
+    "kind": "mean",
+    "source": "الموسوعة القرآنية quranpedia.net",
+    "license": "نص منشور للتوزيع مع نسبة العمل لصاحبه",
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "mean",
+    "name": "معاني الكلمات",
+    "author": "كتب غريب القرآن",
+    "kind": "mean",
+    "source": "الموسوعة القرآنية quranpedia.net",
+    "license": "نص منشور للتوزيع مع نسبة العمل لأصحابه",
+    "enabled": true,
+    "order": 3
+  },
+  {
+    "id": "irab",
+    "name": "الإعراب",
+    "author": "ابن النحاس · Quranic Treebank",
+    "kind": "irab",
+    "source": "quranpedia.net · github.com/NoorBayan/Quranic",
+    "license": "إعراب ابن النحاس: تراث · Quranic Treebank: MIT",
+    "enabled": true,
+    "order": 4
+  },
+  {
+    "id": "sarf",
+    "name": "الصرف",
+    "author": "Quranic Arabic Corpus — د. قيس الدكس",
+    "kind": "sarf",
+    "source": "corpus.quran.com",
+    "license": "GNU GPL — نسبة العمل إلى corpus.quran.com مطلوبة",
+    "enabled": true,
+    "order": 5
+  }
+]
